@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "full-trade-assessment-exceptions-v1",
+  "status": "reviewed",
+  "reviewedBy": "codex-root-assessment-quality-review-20260817",
+  "reviewedAt": "2026-08-17T00:00:00+00:00",
+  "inputs": {
+    "sourceTradesSha256": "c386141d64765323db8cc361326a9577d6a32688dce42c52924a629c94aefce8",
+    "indexSha256": "267ca242993f48629716d565f56982e7f419494deda9eae71eb8969cffea0ce0",
+    "bootstrapPlanSha256": "fc52f442cd32db3833f5dc6a63a503407483f157b2e05edc1e0829878f0ff1f4"
+  },
+  "policy": {
+    "priceUnitWarningAccepted": true,
+    "reviewedHistoryGapAccepted": true,
+    "rawTradeBytesUnchanged": true,
+    "rawHistoryBytesUnchanged": true,
+    "marketStatusForExceptionTrades": "unavailable",
+    "reason": "Publish the immutable source with explicit terminal quality exceptions; never substitute prices or fabricate a mixed-source candle."
+  },
+  "exceptions": [
+    {
+      "exceptionId": "full-1635-price-unit-warning",
+      "kind": "price_unit_warning",
+      "canonicalKey": "full:1635",
+      "baseSymbol": "ETH",
+      "tradeFingerprintSha256": "727da67498f93cdbd9797d550273374f6d32f07eb4b30f55842fdc239eac33b6",
+      "reason": "Workbook prices are approximately 1/4920 of the matched ETH candles and resemble adjacent CHZ rows; raw workbook prices are preserved and the trade remains unavailable.",
+      "events": [
+        {"side":"entry","timeframe":"1m","expectedCandle":"2022-11-18T11:31:00+00:00","candleLow":1217.47,"candleHigh":1218.0,"ratio":4919.070707070708},
+        {"side":"exit","timeframe":"1m","expectedCandle":"2022-11-18T11:44:00+00:00","candleLow":1213.71,"candleHigh":1214.94,"ratio":4929.772542648254},
+        {"side":"entry","timeframe":"5m","expectedCandle":"2022-11-18T11:30:00+00:00","candleLow":1216.5,"candleHigh":1218.0,"ratio":4915.151515151515},
+        {"side":"exit","timeframe":"5m","expectedCandle":"2022-11-18T11:40:00+00:00","candleLow":1213.71,"candleHigh":1216.25,"ratio":4929.772542648254},
+        {"side":"entry","timeframe":"15m","expectedCandle":"2022-11-18T11:30:00+00:00","candleLow":1213.71,"candleHigh":1218.0,"ratio":4903.878787878788},
+        {"side":"exit","timeframe":"15m","expectedCandle":"2022-11-18T11:30:00+00:00","candleLow":1213.71,"candleHigh":1218.0,"ratio":4929.772542648254},
+        {"side":"entry","timeframe":"1h","expectedCandle":"2022-11-18T11:00:00+00:00","candleLow":1213.71,"candleHigh":1221.19,"ratio":4903.878787878788},
+        {"side":"exit","timeframe":"1h","expectedCandle":"2022-11-18T11:00:00+00:00","candleLow":1213.71,"candleHigh":1221.19,"ratio":4929.772542648254},
+        {"side":"entry","timeframe":"4h","expectedCandle":"2022-11-18T08:00:00+00:00","candleLow":1202.34,"candleHigh":1224.95,"ratio":4857.939393939394},
+        {"side":"exit","timeframe":"4h","expectedCandle":"2022-11-18T08:00:00+00:00","candleLow":1202.34,"candleHigh":1224.95,"ratio":4883.5905767668555},
+        {"side":"entry","timeframe":"1d","expectedCandle":"2022-11-18T00:00:00+00:00","candleLow":1198.48,"candleHigh":1235.0,"ratio":4842.343434343435},
+        {"side":"exit","timeframe":"1d","expectedCandle":"2022-11-18T00:00:00+00:00","candleLow":1198.48,"candleHigh":1235.0,"ratio":4867.912266450041}
+      ]
+    },
+    {
+      "exceptionId": "full-3483-reviewed-history-gap",
+      "kind": "reviewed_history_gap",
+      "canonicalKey": "full:3483",
+      "baseSymbol": "BSV",
+      "tradeFingerprintSha256": "82258b1159e555d75530ee8ed8902e37cfac614a0c05262fe31b2198fe2cd712",
+      "reason": "The required 2023-10-20 12:00Z 4h bucket is continuous at 1m but crosses OKX/Binance source ownership; the derivation contract correctly refuses a fabricated mixed-source candle.",
+      "events": [
+        {"side":"entry","timeframe":"4h","expectedCandle":"2023-10-20T12:00:00+00:00","status":"reviewed_gap","frameFile":"/data/history/BSV/4h.d9897f729992c-e969a8476557-d94107fdb10e.json","frameOutputSha256":"a06b37a5f8166cbd20db051757cf6e43ebc218d0b7332ef11d65a0a1c6b5739f","fallbackStatus":"documented-unresolved","fallbackReason":"fetch-error","requiredEventBucket":false,"sourceSegments":[{"source":"okx_spot","adapterSource":"okx","marketSymbol":"BSV-USDT","start":"2023-08-20T16:00:00+00:00","end":"2023-10-20T12:30:00+00:00","effectiveSegmentIndex":8},{"source":"binance","adapterSource":"binance","marketSymbol":"BSVUSDT","start":"2023-10-20T12:30:00+00:00","end":"2026-08-12T12:40:00+00:00","effectiveSegmentIndex":9}],"bucketStart":"2023-10-20T12:00:00+00:00","bucketEndExclusive":"2023-10-20T16:00:00+00:00","minuteCount":240,"eventSetSha256":"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"}
+      ]
+    },
+    {
+      "exceptionId": "full-4305-price-unit-warning",
+      "kind": "price_unit_warning",
+      "canonicalKey": "full:4305",
+      "baseSymbol": "DOGE",
+      "tradeFingerprintSha256": "cce4a75cab4a1413ff59b32b9f790a736ac03235b38377be5c6c03815070c901",
+      "reason": "Workbook prices are approximately 1/32000 of the matched DOGE candles and resemble adjacent PEPE rows; raw workbook prices are preserved and the trade remains unavailable.",
+      "events": [
+        {"side":"entry","timeframe":"1m","expectedCandle":"2024-03-01T16:46:00+00:00","candleLow":0.12849,"candleHigh":0.13,"ratio":32283.91959798995},
+        {"side":"exit","timeframe":"1m","expectedCandle":"2024-03-01T16:46:00+00:00","candleLow":0.12849,"candleHigh":0.13,"ratio":32861.89258312021},
+        {"side":"entry","timeframe":"5m","expectedCandle":"2024-03-01T16:45:00+00:00","candleLow":0.12846,"candleHigh":0.13014,"ratio":32276.381909547737},
+        {"side":"exit","timeframe":"5m","expectedCandle":"2024-03-01T16:45:00+00:00","candleLow":0.12846,"candleHigh":0.13014,"ratio":32854.2199488491},
+        {"side":"entry","timeframe":"15m","expectedCandle":"2024-03-01T16:45:00+00:00","candleLow":0.12846,"candleHigh":0.13014,"ratio":32276.381909547737},
+        {"side":"exit","timeframe":"15m","expectedCandle":"2024-03-01T16:45:00+00:00","candleLow":0.12846,"candleHigh":0.13014,"ratio":32854.2199488491},
+        {"side":"entry","timeframe":"1h","expectedCandle":"2024-03-01T16:00:00+00:00","candleLow":0.1244,"candleHigh":0.13029,"ratio":31256.281407035174},
+        {"side":"exit","timeframe":"1h","expectedCandle":"2024-03-01T16:00:00+00:00","candleLow":0.1244,"candleHigh":0.13029,"ratio":31815.856777493605},
+        {"side":"entry","timeframe":"4h","expectedCandle":"2024-03-01T16:00:00+00:00","candleLow":0.1244,"candleHigh":0.13965,"ratio":31256.281407035174},
+        {"side":"exit","timeframe":"4h","expectedCandle":"2024-03-01T16:00:00+00:00","candleLow":0.1244,"candleHigh":0.13965,"ratio":31815.856777493605},
+        {"side":"entry","timeframe":"1d","expectedCandle":"2024-03-01T00:00:00+00:00","candleLow":0.11702,"candleHigh":0.1458,"ratio":29402.010050251254},
+        {"side":"exit","timeframe":"1d","expectedCandle":"2024-03-01T00:00:00+00:00","candleLow":0.11702,"candleHigh":0.1458,"ratio":29928.38874680307}
+      ]
+    }
+  ]
+}

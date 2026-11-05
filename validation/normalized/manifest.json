@@ -1,0 +1,148 @@
+{
+  "schema_version": "goal1-v1",
+  "generated_at_utc": "2026-08-11T15:08:44.335531+00:00",
+  "source": {
+    "path": "E:\\bit害害\\000交易\\1_2022.5~2024.6浪浪交易交割单数据3 (1).xlsx",
+    "sheet": "5%波动以上单子",
+    "sha256": "a8525453bb907a30ffc792349cb147cff98720f6fd4342d4b49937d0d0d58958"
+  },
+  "trade_count": 150,
+  "confirmed_timezone": "UTC+8",
+  "timezone_evidence": {
+    "scores": {
+      "UTC+0": 0,
+      "UTC+2": 0,
+      "UTC+8": 30,
+      "UTC+9": 0
+    },
+    "winner": "UTC+8",
+    "second_score": 0,
+    "threshold": 27
+  },
+  "market_sources": {
+    "okx": 125,
+    "binance": 14,
+    "bybit": 2
+  },
+  "reference_urls": [
+    "https://replay.uenuo.com/",
+    "https://tradersoul.cc/chart/public/langlang?entry=main",
+    "https://tradersoul.cc/api/trade-report?trader=langlang&entry=main",
+    "https://www.okx.com/api/v5/market/history-candles",
+    "https://fapi.binance.com/fapi/v1/klines",
+    "https://api.bybit.com/v5/market/kline"
+  ],
+  "interval_trade_window_counts": {
+    "1m": 141,
+    "5m": 141,
+    "15m": 141,
+    "1h": 141,
+    "4h": 141,
+    "1d": 141
+  },
+  "unresolved_trade_ids": [
+    22,
+    86,
+    87,
+    89,
+    99,
+    138,
+    139,
+    143,
+    147
+  ],
+  "quality_flag_counts": {
+    "profile": {
+      "zero_duration": 4,
+      "duration_over_24h": 18
+    },
+    "market": {
+      "entry_price_mismatch": 18,
+      "exit_price_mismatch": 30,
+      "market_source_fallback": 16,
+      "market_window_unavailable": 9
+    }
+  },
+  "artifacts": {
+    "validation/normalized/trades.json": {
+      "sha256": "bffa496716237fb261d3ec26cc1721209528692a9d6af195a315305729c061b0",
+      "bytes": 72793
+    },
+    "validation/normalized/representatives.json": {
+      "sha256": "ebdbba95eb40043049a8e8afce9e65e3088a30b6b3c5bb414aafede06a23f6c0",
+      "bytes": 14567
+    },
+    "validation/normalized/trades_with_market.json": {
+      "sha256": "4511811ac9ae3ae26f4cfcfe5a749c8d4bfd962787fc1594fda3de0a99840ad8",
+      "bytes": 77543
+    },
+    "validation/reports/profile.json": {
+      "sha256": "d57bcbce7c2af60140022bb5c0cc1a3c00ebbd81947cc17ef1278b2f4a338eda",
+      "bytes": 3144
+    },
+    "validation/reports/tradersoul_comparison.json": {
+      "sha256": "606ae3b56d4c4d214423388b5da100d119bae87bd735b65a8497065318c2a9cb",
+      "bytes": 32736
+    },
+    "validation/reports/market_coverage.json": {
+      "sha256": "0e18ea2c4b99525850b72774643e7f5dab3dc201fd1694bbeef0cd7d9696f2f2",
+      "bytes": 394915
+    },
+    "validation/reports/data_validation_report.md": {
+      "sha256": "5537377ed05984f225463fcc57b293a1c7c5a9b11b632907a8ff7d703bde7a90",
+      "bytes": 5920
+    },
+    "validation/normalized/trades_with_policy.json": {
+      "sha256": "820e0f153016be4fd8906067d42adae67447ad4be7e56b8614a2f10a8eda3197",
+      "bytes": 82811
+    },
+    "validation/reports/retained_unavailable_policy_report.md": {
+      "sha256": "6948391d6c0638095709c556c77b77dd4dc0a29469186eeafb9b8037a1c5b96d",
+      "bytes": 1841
+    },
+    "validation/normalized/trade_relationships.json": {
+      "sha256": "78a5c8352f9373e244d52531f4a4d17cb8d0b8901c0cd6548176330d8b1b5578",
+      "bytes": 47466
+    },
+    "validation/reports/trade_relationship_validation_report.md": {
+      "sha256": "375412c048462ec02a75799da7b25118674ad393f8d03774fdd7ad1280d11bfa",
+      "bytes": 2048
+    }
+  },
+  "gate": {
+    "status": "passed",
+    "reason": null,
+    "goal2_allowed": true,
+    "relationship_goal_allowed": true
+  },
+  "data_policy": {
+    "unavailable": "retain",
+    "available_count": 141,
+    "unavailable_count": 9,
+    "unavailable_trade_ids": [
+      22,
+      86,
+      87,
+      89,
+      99,
+      138,
+      139,
+      143,
+      147
+    ],
+    "market_status_values": [
+      "available",
+      "unavailable"
+    ],
+    "goal2_status": "passed"
+  },
+  "relationship_validation": {
+    "status": "passed",
+    "chain_count": 0,
+    "fixture_case_count": 7,
+    "fixture_passed_count": 7,
+    "relationship_artifact": "validation/normalized/trade_relationships.json",
+    "ordinary_neighbor_label_rule": "多/空/平",
+    "scale_in_rule": "contiguous same-symbol same-side active-overlap chain"
+  }
+}

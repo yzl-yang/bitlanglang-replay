@@ -1,0 +1,26 @@
+﻿const {chromium}=require('C:/Users/yangjiajun/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const assert=require('node:assert/strict'),fs=require('node:fs');
+const out='.codex-tmp/replay-defaults';fs.mkdirSync(out,{recursive:true});
+(async()=>{const b=await chromium.launch({channel:'chrome',headless:true});const p=await b.newPage({viewport:{width:1600,height:1000}});const errors=[];p.on('pageerror',e=>errors.push(e.message));
+const ready=()=>p.waitForFunction(()=>{const n=document.querySelector('[data-panel=primary]');return n?.dataset.datasetStatus==='ready'&&n.dataset.replaySourceEnd===n.dataset.replayCutoff},{},{timeout:90000});
+const state=()=>p.locator('[data-panel=primary]').evaluate(n=>({...n.dataset,maxSourceEnd:n.querySelector('.chart-canvas')?.dataset.renderedMaxSourceEnd}));
+const stepButton=p.getByRole('button',{name:'回放更新周期',exact:true});
+const chooseStep=async(label)=>{await stepButton.click();await p.getByRole('menuitemradio',{name:label,exact:true}).click()};
+const checkStep=async(label)=>assert.equal((await stepButton.innerText()).replace('⌄','').trim(),label);
+const advance=async(minutes)=>{await ready();const before=+(await state()).replayCutoff;await p.getByRole('button',{name:'单步前进',exact:true}).click();await p.waitForFunction(before=>+document.querySelector('[data-panel=primary]').dataset.replayCutoff>before,before,{timeout:90000});await ready();const after=await state();assert.equal(+after.replayCutoff,(Math.floor(before/(minutes*60))+1)*minutes*60);assert(+after.maxSourceEnd<=+after.replayCutoff);console.log('PASS actual step',minutes,after.replayCutoff)};
+try {
+await p.goto('http://127.0.0.1:4186/?tf=1h&theme=light');await p.getByRole('button',{name:'进入K线回放',exact:true}).click();await ready();assert.equal((await state()).timeframe,'1d');await checkStep('1日');assert.match(await p.getByRole('button',{name:'回放速度',exact:true}).innerText(),/10x/);
+await stepButton.click();assert.equal(await p.getByRole('switch',{name:'自动选择周期'}).getAttribute('aria-checked'),'true');await p.screenshot({path:out+'/update-menu.png'});await p.keyboard.press('Escape');
+await p.getByRole('button',{name:'回放速度',exact:true}).click();await p.screenshot({path:out+'/speed-menu.png'});await p.keyboard.press('Escape');console.log('PASS defaults');
+await p.getByRole('button',{name:'前往日期',exact:true}).click();await p.getByLabel('日期，格式 YYYY-MM-DD',{exact:true}).fill('2025-04-01');await p.getByLabel('时间，格式 HH:mm',{exact:true}).fill('08:00');await p.getByRole('button',{name:'前往到',exact:true}).click();await p.locator('.goto-date-backdrop').waitFor({state:'hidden',timeout:60000});await advance(1440);
+await p.getByRole('tab',{name:'4小时',exact:true}).click();await checkStep('4小时');await advance(240);
+await chooseStep('5分钟');await checkStep('5分钟');await advance(5);await checkStep('5分钟');
+await p.getByRole('tab',{name:'1小时',exact:true}).click();await checkStep('1小时');await advance(60);
+await stepButton.click();await p.getByRole('switch',{name:'自动选择周期'}).click();await p.keyboard.press('Escape');
+await p.getByRole('tab',{name:'1分',exact:true}).click();await checkStep('1小时');await advance(60);console.log('PASS auto-off preserves larger update period');
+await chooseStep('5分钟');await p.getByRole('tab',{name:'4小时',exact:true}).click();await checkStep('5分钟');await advance(5);
+await stepButton.click();await p.getByRole('switch',{name:'自动选择周期'}).click();await p.keyboard.press('Escape');await checkStep('5分钟');
+await p.getByRole('tab',{name:'1日',exact:true}).click();await checkStep('1日');await ready();
+const before=+(await state()).replayCutoff;await p.getByRole('button',{name:'播放回放',exact:true}).click();await p.waitForFunction(before=>+document.querySelector('[data-panel=primary]').dataset.replayCutoff>=before+3*86400,before,{timeout:90000});await p.getByRole('button',{name:'暂停回放',exact:true}).click();await ready();console.log('PASS 10x playback advances days');
+await p.screenshot({path:out+'/default-preview.png'});assert.deepEqual(errors,[]);fs.writeFileSync(out+'/results.json',JSON.stringify({passed:true,errors,state:await state()},null,2));console.log('ALL PASS');
+}finally{await b.close()}})().catch(e=>{console.error(e);process.exit(1)});

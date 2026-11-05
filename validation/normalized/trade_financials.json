@@ -1,0 +1,1052 @@
+{
+  "1": {
+    "feeUsd": -0.3008,
+    "turnoverUsd": 602.0,
+    "maxPositionQuantity": 279.0,
+    "maxPositionValueUsd": 292.0,
+    "maxMarginUsd": 292.0
+  },
+  "2": {
+    "feeUsd": -1.19,
+    "turnoverUsd": 3073.0,
+    "maxPositionQuantity": 384.0,
+    "maxPositionValueUsd": 1492.0,
+    "maxMarginUsd": 149.0
+  },
+  "3": {
+    "feeUsd": -7.15,
+    "turnoverUsd": 20100.0,
+    "maxPositionQuantity": 2309.0,
+    "maxPositionValueUsd": 9335.0,
+    "maxMarginUsd": 933.0
+  },
+  "4": {
+    "feeUsd": -19.8,
+    "turnoverUsd": 39600.0,
+    "maxPositionQuantity": 17000.0,
+    "maxPositionValueUsd": 19200.0,
+    "maxMarginUsd": 1480.0
+  },
+  "5": {
+    "feeUsd": -33.6,
+    "turnoverUsd": 67200.0,
+    "maxPositionQuantity": 4167.0,
+    "maxPositionValueUsd": 28330.0,
+    "maxMarginUsd": 2833.0
+  },
+  "6": {
+    "feeUsd": -21.0,
+    "turnoverUsd": 42000.0,
+    "maxPositionQuantity": 2081.0,
+    "maxPositionValueUsd": 20500.0,
+    "maxMarginUsd": 2049.0
+  },
+  "7": {
+    "feeUsd": -42.6,
+    "turnoverUsd": 85300.0,
+    "maxPositionQuantity": 4418.0,
+    "maxPositionValueUsd": 40200.0,
+    "maxMarginUsd": 4016.0
+  },
+  "8": {
+    "feeUsd": -37.3,
+    "turnoverUsd": 74600.0,
+    "maxPositionQuantity": 3760.0,
+    "maxPositionValueUsd": 38300.0,
+    "maxMarginUsd": 3834.0
+  },
+  "9": {
+    "feeUsd": -50.7,
+    "turnoverUsd": 101000.0,
+    "maxPositionQuantity": 40600.0,
+    "maxPositionValueUsd": 52100.0,
+    "maxMarginUsd": 4006.0
+  },
+  "10": {
+    "feeUsd": -58.6,
+    "turnoverUsd": 117000.0,
+    "maxPositionQuantity": 20000.0,
+    "maxPositionValueUsd": 56400.0,
+    "maxMarginUsd": 3759.0
+  },
+  "11": {
+    "feeUsd": -19.2,
+    "turnoverUsd": 38400.0,
+    "maxPositionQuantity": 31400.0,
+    "maxPositionValueUsd": 18600.0,
+    "maxMarginUsd": 1863.0
+  },
+  "12": {
+    "feeUsd": -28.9,
+    "turnoverUsd": 75100.0,
+    "maxPositionQuantity": 12200.0,
+    "maxPositionValueUsd": 35800.0,
+    "maxMarginUsd": 3575.0
+  },
+  "13": {
+    "feeUsd": -22.1,
+    "turnoverUsd": 44100.0,
+    "maxPositionQuantity": 9000.0,
+    "maxPositionValueUsd": 21000.0,
+    "maxMarginUsd": 1051.0
+  },
+  "14": {
+    "feeUsd": -17.8,
+    "turnoverUsd": 35600.0,
+    "maxPositionQuantity": 0.91,
+    "maxPositionValueUsd": 17300.0,
+    "maxMarginUsd": 346.0
+  },
+  "15": {
+    "feeUsd": -41.6,
+    "turnoverUsd": 83300.0,
+    "maxPositionQuantity": 1.98,
+    "maxPositionValueUsd": 40400.0,
+    "maxMarginUsd": 538.0
+  },
+  "16": {
+    "feeUsd": -13.2,
+    "turnoverUsd": 26400.0,
+    "maxPositionQuantity": 9204.0,
+    "maxPositionValueUsd": 12700.0,
+    "maxMarginUsd": 844.0
+  },
+  "17": {
+    "feeUsd": -27.4,
+    "turnoverUsd": 54700.0,
+    "maxPositionQuantity": 1690000000.0,
+    "maxPositionValueUsd": 26700.0,
+    "maxMarginUsd": 1335.0
+  },
+  "18": {
+    "feeUsd": -13.1,
+    "turnoverUsd": 26200.0,
+    "maxPositionQuantity": 1784.0,
+    "maxPositionValueUsd": 14500.0,
+    "maxMarginUsd": 724.0
+  },
+  "19": {
+    "feeUsd": -11.9,
+    "turnoverUsd": 23900.0,
+    "maxPositionQuantity": 5406.0,
+    "maxPositionValueUsd": 10800.0,
+    "maxMarginUsd": 1079.0
+  },
+  "20": {
+    "feeUsd": -11.1,
+    "turnoverUsd": 22200.0,
+    "maxPositionQuantity": 2145.0,
+    "maxPositionValueUsd": 10700.0,
+    "maxMarginUsd": 1074.0
+  },
+  "21": {
+    "feeUsd": -9.74,
+    "turnoverUsd": 19500.0,
+    "maxPositionQuantity": 1372.0,
+    "maxPositionValueUsd": 10100.0,
+    "maxMarginUsd": 1006.0
+  },
+  "22": {
+    "feeUsd": -12.7,
+    "turnoverUsd": 25500.0,
+    "maxPositionQuantity": 256000.0,
+    "maxPositionValueUsd": 12200.0,
+    "maxMarginUsd": 680.0
+  },
+  "23": {
+    "feeUsd": -17.1,
+    "turnoverUsd": 34300.0,
+    "maxPositionQuantity": 1660000.0,
+    "maxPositionValueUsd": 16300.0,
+    "maxMarginUsd": 1087.0
+  },
+  "24": {
+    "feeUsd": -32.9,
+    "turnoverUsd": 65900.0,
+    "maxPositionQuantity": 16300.0,
+    "maxPositionValueUsd": 31968.0,
+    "maxMarginUsd": 1776.0
+  },
+  "25": {
+    "feeUsd": -36.4,
+    "turnoverUsd": 72800.0,
+    "maxPositionQuantity": 17200.0,
+    "maxPositionValueUsd": 35500.0,
+    "maxMarginUsd": 2364.0
+  },
+  "26": {
+    "feeUsd": -67.8,
+    "turnoverUsd": 136000.0,
+    "maxPositionQuantity": 726000.0,
+    "maxPositionValueUsd": 71438.4,
+    "maxMarginUsd": 3390.0
+  },
+  "27": {
+    "feeUsd": -74.5,
+    "turnoverUsd": 149000.0,
+    "maxPositionQuantity": 597000.0,
+    "maxPositionValueUsd": 76500.0,
+    "maxMarginUsd": 3827.0
+  },
+  "28": {
+    "feeUsd": -73.0,
+    "turnoverUsd": 146000.0,
+    "maxPositionQuantity": 601000.0,
+    "maxPositionValueUsd": 71100.0,
+    "maxMarginUsd": 3556.0
+  },
+  "29": {
+    "feeUsd": -42.1,
+    "turnoverUsd": 84300.0,
+    "maxPositionQuantity": 10500.0,
+    "maxPositionValueUsd": 40500.0,
+    "maxMarginUsd": 4053.0
+  },
+  "30": {
+    "feeUsd": -30.5,
+    "turnoverUsd": 60900.0,
+    "maxPositionQuantity": 5864.0,
+    "maxPositionValueUsd": 31900.0,
+    "maxMarginUsd": 3190.0
+  },
+  "31": {
+    "feeUsd": -38.4,
+    "turnoverUsd": 76800.0,
+    "maxPositionQuantity": 7547.0,
+    "maxPositionValueUsd": 40900.0,
+    "maxMarginUsd": 4089.0
+  },
+  "32": {
+    "feeUsd": -46.4,
+    "turnoverUsd": 92800.0,
+    "maxPositionQuantity": 15900.0,
+    "maxPositionValueUsd": 49300.0,
+    "maxMarginUsd": 3793.0
+  },
+  "33": {
+    "feeUsd": -14.4,
+    "turnoverUsd": 28800.0,
+    "maxPositionQuantity": 5565.0,
+    "maxPositionValueUsd": 13960.0,
+    "maxMarginUsd": 1396.0
+  },
+  "34": {
+    "feeUsd": -44.8,
+    "turnoverUsd": 89600.0,
+    "maxPositionQuantity": 460.0,
+    "maxPositionValueUsd": 32600.0,
+    "maxMarginUsd": 3264.0
+  },
+  "35": {
+    "feeUsd": -75.6,
+    "turnoverUsd": 151000.0,
+    "maxPositionQuantity": 1810000.0,
+    "maxPositionValueUsd": 73600.0,
+    "maxMarginUsd": 4088.0
+  },
+  "36": {
+    "feeUsd": -53.2,
+    "turnoverUsd": 106000.0,
+    "maxPositionQuantity": 4951.0,
+    "maxPositionValueUsd": 40700.0,
+    "maxMarginUsd": 2715.0
+  },
+  "37": {
+    "feeUsd": -44.9,
+    "turnoverUsd": 103000.0,
+    "maxPositionQuantity": 2790.0,
+    "maxPositionValueUsd": 55100.0,
+    "maxMarginUsd": 5513.0
+  },
+  "38": {
+    "feeUsd": -32.2,
+    "turnoverUsd": 107000.0,
+    "maxPositionQuantity": 19400.0,
+    "maxPositionValueUsd": 49000.0,
+    "maxMarginUsd": 9792.0
+  },
+  "39": {
+    "feeUsd": -64.5,
+    "turnoverUsd": 215000.0,
+    "maxPositionQuantity": 27900.0,
+    "maxPositionValueUsd": 118000.0,
+    "maxMarginUsd": 11800.0
+  },
+  "40": {
+    "feeUsd": -72.5,
+    "turnoverUsd": 145000.0,
+    "maxPositionQuantity": 712000.0,
+    "maxPositionValueUsd": 70600.0,
+    "maxMarginUsd": 7058.0
+  },
+  "41": {
+    "feeUsd": -78.6,
+    "turnoverUsd": 157000.0,
+    "maxPositionQuantity": 584000.0,
+    "maxPositionValueUsd": 75600.0,
+    "maxMarginUsd": 7563.0
+  },
+  "42": {
+    "feeUsd": -16.0,
+    "turnoverUsd": 53400.0,
+    "maxPositionQuantity": 21700.0,
+    "maxPositionValueUsd": 25900.0,
+    "maxMarginUsd": 2590.0
+  },
+  "43": {
+    "feeUsd": -14.2,
+    "turnoverUsd": 72100.0,
+    "maxPositionQuantity": 163000.0,
+    "maxPositionValueUsd": 35100.0,
+    "maxMarginUsd": 3510.0
+  },
+  "44": {
+    "feeUsd": -26.1,
+    "turnoverUsd": 87100.0,
+    "maxPositionQuantity": 125000.0,
+    "maxPositionValueUsd": 44900.0,
+    "maxMarginUsd": 4493.0
+  },
+  "45": {
+    "feeUsd": -95.8,
+    "turnoverUsd": 319000.0,
+    "maxPositionQuantity": 514000.0,
+    "maxPositionValueUsd": 156000.0,
+    "maxMarginUsd": 10400.0
+  },
+  "46": {
+    "feeUsd": -23.0,
+    "turnoverUsd": 76800.0,
+    "maxPositionQuantity": 192000.0,
+    "maxPositionValueUsd": 37100.0,
+    "maxMarginUsd": 3706.0
+  },
+  "47": {
+    "feeUsd": -17.4,
+    "turnoverUsd": 58100.0,
+    "maxPositionQuantity": 218000.0,
+    "maxPositionValueUsd": 26200.0,
+    "maxMarginUsd": 2618.0
+  },
+  "48": {
+    "feeUsd": -13.9,
+    "turnoverUsd": 46400.0,
+    "maxPositionQuantity": 19600.0,
+    "maxPositionValueUsd": 22500.0,
+    "maxMarginUsd": 4498.0
+  },
+  "49": {
+    "feeUsd": -37.6,
+    "turnoverUsd": 125000.0,
+    "maxPositionQuantity": 161000.0,
+    "maxPositionValueUsd": 61100.0,
+    "maxMarginUsd": 3054.0
+  },
+  "50": {
+    "feeUsd": -55.8,
+    "turnoverUsd": 112000.0,
+    "maxPositionQuantity": 32900.0,
+    "maxPositionValueUsd": 54400.0,
+    "maxMarginUsd": 10900.0
+  },
+  "51": {
+    "feeUsd": -17.1,
+    "turnoverUsd": 34300.0,
+    "maxPositionQuantity": 17600000000.0,
+    "maxPositionValueUsd": 16300.0,
+    "maxMarginUsd": 3268.0
+  },
+  "52": {
+    "feeUsd": -24.2,
+    "turnoverUsd": 48400.0,
+    "maxPositionQuantity": 15300000000.0,
+    "maxPositionValueUsd": 23500.0,
+    "maxMarginUsd": 4700.0
+  },
+  "53": {
+    "feeUsd": -32.8,
+    "turnoverUsd": 65600.0,
+    "maxPositionQuantity": 17500000000.0,
+    "maxPositionValueUsd": 31100.0,
+    "maxMarginUsd": 6226.0
+  },
+  "54": {
+    "feeUsd": -26.8,
+    "turnoverUsd": 53700.0,
+    "maxPositionQuantity": 6960000000.0,
+    "maxPositionValueUsd": 26000.0,
+    "maxMarginUsd": 5206.0
+  },
+  "55": {
+    "feeUsd": -33.5,
+    "turnoverUsd": 67000.0,
+    "maxPositionQuantity": 8620000000.0,
+    "maxPositionValueUsd": 35300.0,
+    "maxMarginUsd": 7068.0
+  },
+  "56": {
+    "feeUsd": -90.1,
+    "turnoverUsd": 180000.0,
+    "maxPositionQuantity": 34000000000.0,
+    "maxPositionValueUsd": 86400.0,
+    "maxMarginUsd": 8636.0
+  },
+  "57": {
+    "feeUsd": -45.2,
+    "turnoverUsd": 90400.0,
+    "maxPositionQuantity": 38800.0,
+    "maxPositionValueUsd": 47300.0,
+    "maxMarginUsd": 9460.0
+  },
+  "58": {
+    "feeUsd": -48.3,
+    "turnoverUsd": 96500.0,
+    "maxPositionQuantity": 25100000000.0,
+    "maxPositionValueUsd": 49800.0,
+    "maxMarginUsd": 9951.0
+  },
+  "59": {
+    "feeUsd": -51.7,
+    "turnoverUsd": 103000.0,
+    "maxPositionQuantity": 5876.0,
+    "maxPositionValueUsd": 50300.0,
+    "maxMarginUsd": 10100.0
+  },
+  "60": {
+    "feeUsd": -49.6,
+    "turnoverUsd": 99300.0,
+    "maxPositionQuantity": 168060.0,
+    "maxPositionValueUsd": 51300.0,
+    "maxMarginUsd": 10300.0
+  },
+  "61": {
+    "feeUsd": -50.5,
+    "turnoverUsd": 101000.0,
+    "maxPositionQuantity": 13400.0,
+    "maxPositionValueUsd": 52500.0,
+    "maxMarginUsd": 10500.0
+  },
+  "62": {
+    "feeUsd": -109.0,
+    "turnoverUsd": 218000.0,
+    "maxPositionQuantity": 545.0,
+    "maxPositionValueUsd": 102000.0,
+    "maxMarginUsd": 10200.0
+  },
+  "63": {
+    "feeUsd": -155.0,
+    "turnoverUsd": 310000.0,
+    "maxPositionQuantity": 727.0,
+    "maxPositionValueUsd": 145000.0,
+    "maxMarginUsd": 14500.0
+  },
+  "64": {
+    "feeUsd": -48.9,
+    "turnoverUsd": 97800.0,
+    "maxPositionQuantity": 21300.0,
+    "maxPositionValueUsd": 47200.0,
+    "maxMarginUsd": 9442.0
+  },
+  "65": {
+    "feeUsd": -93.0,
+    "turnoverUsd": 193000.0,
+    "maxPositionQuantity": 97000.0,
+    "maxPositionValueUsd": 63400.0,
+    "maxMarginUsd": 6340.0
+  },
+  "66": {
+    "feeUsd": -49.5,
+    "turnoverUsd": 98900.0,
+    "maxPositionQuantity": 38000.0,
+    "maxPositionValueUsd": 48200.0,
+    "maxMarginUsd": 9636.0
+  },
+  "67": {
+    "feeUsd": -44.5,
+    "turnoverUsd": 89000.0,
+    "maxPositionQuantity": 18907.0,
+    "maxPositionValueUsd": 47400.0,
+    "maxMarginUsd": 9483.0
+  },
+  "68": {
+    "feeUsd": -48.2,
+    "turnoverUsd": 96400.0,
+    "maxPositionQuantity": 99800.0,
+    "maxPositionValueUsd": 50400.0,
+    "maxMarginUsd": 10100.0
+  },
+  "69": {
+    "feeUsd": -51.5,
+    "turnoverUsd": 103000.0,
+    "maxPositionQuantity": 103000.0,
+    "maxPositionValueUsd": 53137.7,
+    "maxMarginUsd": 9992.0
+  },
+  "70": {
+    "feeUsd": -66.9,
+    "turnoverUsd": 156000.0,
+    "maxPositionQuantity": 138000.0,
+    "maxPositionValueUsd": 74600.0,
+    "maxMarginUsd": 14900.0
+  },
+  "71": {
+    "feeUsd": -51.8,
+    "turnoverUsd": 104000.0,
+    "maxPositionQuantity": 93800.0,
+    "maxPositionValueUsd": 50400.0,
+    "maxMarginUsd": 10100.0
+  },
+  "72": {
+    "feeUsd": -52.9,
+    "turnoverUsd": 106000.0,
+    "maxPositionQuantity": 124000.0,
+    "maxPositionValueUsd": 51600.0,
+    "maxMarginUsd": 10300.0
+  },
+  "73": {
+    "feeUsd": -52.9,
+    "turnoverUsd": 106000.0,
+    "maxPositionQuantity": 150000.0,
+    "maxPositionValueUsd": 50500.0,
+    "maxMarginUsd": 10100.0
+  },
+  "74": {
+    "feeUsd": -55.3,
+    "turnoverUsd": 111000.0,
+    "maxPositionQuantity": 166000.0,
+    "maxPositionValueUsd": 53500.0,
+    "maxMarginUsd": 10700.0
+  },
+  "75": {
+    "feeUsd": -56.4,
+    "turnoverUsd": 113000.0,
+    "maxPositionQuantity": 8501.0,
+    "maxPositionValueUsd": 50900.0,
+    "maxMarginUsd": 10200.0
+  },
+  "76": {
+    "feeUsd": -40.6,
+    "turnoverUsd": 131000.0,
+    "maxPositionQuantity": 7920.0,
+    "maxPositionValueUsd": 67300.0,
+    "maxMarginUsd": 13500.0
+  },
+  "77": {
+    "feeUsd": -188.0,
+    "turnoverUsd": 376000.0,
+    "maxPositionQuantity": 7.15,
+    "maxPositionValueUsd": 203000.0,
+    "maxMarginUsd": 20300.0
+  },
+  "78": {
+    "feeUsd": -55.7,
+    "turnoverUsd": 111000.0,
+    "maxPositionQuantity": 104000.0,
+    "maxPositionValueUsd": 53900.0,
+    "maxMarginUsd": 10800.0
+  },
+  "79": {
+    "feeUsd": -55.2,
+    "turnoverUsd": 110000.0,
+    "maxPositionQuantity": 3502.0,
+    "maxPositionValueUsd": 53400.0,
+    "maxMarginUsd": 10700.0
+  },
+  "80": {
+    "feeUsd": -52.2,
+    "turnoverUsd": 104000.0,
+    "maxPositionQuantity": 86100.0,
+    "maxPositionValueUsd": 47800.0,
+    "maxMarginUsd": 9555.0
+  },
+  "81": {
+    "feeUsd": -34.0,
+    "turnoverUsd": 80700.0,
+    "maxPositionQuantity": 33800.0,
+    "maxPositionValueUsd": 37900.0,
+    "maxMarginUsd": 7587.0
+  },
+  "82": {
+    "feeUsd": -75.2,
+    "turnoverUsd": 150000.0,
+    "maxPositionQuantity": 63000.0,
+    "maxPositionValueUsd": 79900.0,
+    "maxMarginUsd": 16000.0
+  },
+  "83": {
+    "feeUsd": -76.2,
+    "turnoverUsd": 152000.0,
+    "maxPositionQuantity": 260000.0,
+    "maxPositionValueUsd": 74300.0,
+    "maxMarginUsd": 14900.0
+  },
+  "84": {
+    "feeUsd": -52.7,
+    "turnoverUsd": 105000.0,
+    "maxPositionQuantity": 2370000.0,
+    "maxPositionValueUsd": 49900.0,
+    "maxMarginUsd": 9982.0
+  },
+  "85": {
+    "feeUsd": -82.4,
+    "turnoverUsd": 165000.0,
+    "maxPositionQuantity": 67800.0,
+    "maxPositionValueUsd": 80000.0,
+    "maxMarginUsd": 16000.0
+  },
+  "86": {
+    "feeUsd": -46.6,
+    "turnoverUsd": 125000.0,
+    "maxPositionQuantity": 10300000000.0,
+    "maxPositionValueUsd": 59500.0,
+    "maxMarginUsd": 11900.0
+  },
+  "87": {
+    "feeUsd": -20.9,
+    "turnoverUsd": 41700.0,
+    "maxPositionQuantity": 2970000000.0,
+    "maxPositionValueUsd": 18600.0,
+    "maxMarginUsd": 3715.0
+  },
+  "88": {
+    "feeUsd": -105.0,
+    "turnoverUsd": 305000.0,
+    "maxPositionQuantity": 12300.0,
+    "maxPositionValueUsd": 124000.0,
+    "maxMarginUsd": 24900.0
+  },
+  "89": {
+    "feeUsd": -39.6,
+    "turnoverUsd": 79200.0,
+    "maxPositionQuantity": 5440000000.0,
+    "maxPositionValueUsd": 38300.0,
+    "maxMarginUsd": 7656.0
+  },
+  "90": {
+    "feeUsd": -188.0,
+    "turnoverUsd": 377000.0,
+    "maxPositionQuantity": 69800.0,
+    "maxPositionValueUsd": 183000.0,
+    "maxMarginUsd": 36700.0
+  },
+  "91": {
+    "feeUsd": -105.0,
+    "turnoverUsd": 209000.0,
+    "maxPositionQuantity": 1148.0,
+    "maxPositionValueUsd": 102000.0,
+    "maxMarginUsd": 20400.0
+  },
+  "92": {
+    "feeUsd": -48.9,
+    "turnoverUsd": 163000.0,
+    "maxPositionQuantity": 13100.0,
+    "maxPositionValueUsd": 78500.0,
+    "maxMarginUsd": 15700.0
+  },
+  "93": {
+    "feeUsd": -81.6,
+    "turnoverUsd": 272000.0,
+    "maxPositionQuantity": 2364.0,
+    "maxPositionValueUsd": 130000.0,
+    "maxMarginUsd": 26100.0
+  },
+  "94": {
+    "feeUsd": -45.4,
+    "turnoverUsd": 151000.0,
+    "maxPositionQuantity": 146000.0,
+    "maxPositionValueUsd": 73400.0,
+    "maxMarginUsd": 14700.0
+  },
+  "95": {
+    "feeUsd": -46.8,
+    "turnoverUsd": 156000.0,
+    "maxPositionQuantity": 163000.0,
+    "maxPositionValueUsd": 75700.0,
+    "maxMarginUsd": 15100.0
+  },
+  "96": {
+    "feeUsd": -47.3,
+    "turnoverUsd": 158000.0,
+    "maxPositionQuantity": 9700000.0,
+    "maxPositionValueUsd": 75400.0,
+    "maxMarginUsd": 15100.0
+  },
+  "97": {
+    "feeUsd": -50.2,
+    "turnoverUsd": 167000.0,
+    "maxPositionQuantity": 148000.0,
+    "maxPositionValueUsd": 77200.0,
+    "maxMarginUsd": 15400.0
+  },
+  "98": {
+    "feeUsd": -53.1,
+    "turnoverUsd": 177000.0,
+    "maxPositionQuantity": 55000.0,
+    "maxPositionValueUsd": 83200.0,
+    "maxMarginUsd": 8325.0
+  },
+  "99": {
+    "feeUsd": -29.8,
+    "turnoverUsd": 99500.0,
+    "maxPositionQuantity": 755000.0,
+    "maxPositionValueUsd": 51000.0,
+    "maxMarginUsd": 10200.0
+  },
+  "100": {
+    "feeUsd": -47.6,
+    "turnoverUsd": 159000.0,
+    "maxPositionQuantity": 1140000.0,
+    "maxPositionValueUsd": 75100.0,
+    "maxMarginUsd": 15000.0
+  },
+  "101": {
+    "feeUsd": -41.8,
+    "turnoverUsd": 139000.0,
+    "maxPositionQuantity": 1050000.0,
+    "maxPositionValueUsd": 75500.0,
+    "maxMarginUsd": 15100.0
+  },
+  "102": {
+    "feeUsd": -44.3,
+    "turnoverUsd": 148000.0,
+    "maxPositionQuantity": 351000.0,
+    "maxPositionValueUsd": 71600.0,
+    "maxMarginUsd": 14300.0
+  },
+  "103": {
+    "feeUsd": -187.0,
+    "turnoverUsd": 622000.0,
+    "maxPositionQuantity": 7.82,
+    "maxPositionValueUsd": 295000.0,
+    "maxMarginUsd": 14800.0
+  },
+  "104": {
+    "feeUsd": -252.0,
+    "turnoverUsd": 840000.0,
+    "maxPositionQuantity": 46500.0,
+    "maxPositionValueUsd": 181000.0,
+    "maxMarginUsd": 22700.0
+  },
+  "105": {
+    "feeUsd": -54.8,
+    "turnoverUsd": 183000.0,
+    "maxPositionQuantity": 2170000.0,
+    "maxPositionValueUsd": 87500.0,
+    "maxMarginUsd": 17500.0
+  },
+  "106": {
+    "feeUsd": -61.2,
+    "turnoverUsd": 204000.0,
+    "maxPositionQuantity": 114000.0,
+    "maxPositionValueUsd": 106500.0,
+    "maxMarginUsd": 21300.0
+  },
+  "107": {
+    "feeUsd": -72.0,
+    "turnoverUsd": 240000.0,
+    "maxPositionQuantity": 2050.0,
+    "maxPositionValueUsd": 113000.0,
+    "maxMarginUsd": 22600.0
+  },
+  "108": {
+    "feeUsd": -92.8,
+    "turnoverUsd": 309000.0,
+    "maxPositionQuantity": 2747.0,
+    "maxPositionValueUsd": 150000.0,
+    "maxMarginUsd": 30000.0
+  },
+  "109": {
+    "feeUsd": -137.0,
+    "turnoverUsd": 456000.0,
+    "maxPositionQuantity": 3381.0,
+    "maxPositionValueUsd": 201000.0,
+    "maxMarginUsd": 40200.0
+  },
+  "110": {
+    "feeUsd": -130.0,
+    "turnoverUsd": 434000.0,
+    "maxPositionQuantity": 19400.0,
+    "maxPositionValueUsd": 199000.0,
+    "maxMarginUsd": 39900.0
+  },
+  "111": {
+    "feeUsd": -281.0,
+    "turnoverUsd": 936000.0,
+    "maxPositionQuantity": 11.1,
+    "maxPositionValueUsd": 491000.0,
+    "maxMarginUsd": 49100.0
+  },
+  "112": {
+    "feeUsd": -122.0,
+    "turnoverUsd": 408000.0,
+    "maxPositionQuantity": 4710000.0,
+    "maxPositionValueUsd": 213000.0,
+    "maxMarginUsd": 42600.0
+  },
+  "113": {
+    "feeUsd": -101.0,
+    "turnoverUsd": 338000.0,
+    "maxPositionQuantity": 3240000.0,
+    "maxPositionValueUsd": 175500.0,
+    "maxMarginUsd": 35100.0
+  },
+  "114": {
+    "feeUsd": -227.0,
+    "turnoverUsd": 738000.0,
+    "maxPositionQuantity": 148.0,
+    "maxPositionValueUsd": 369000.0,
+    "maxMarginUsd": 36900.0
+  },
+  "115": {
+    "feeUsd": -247.0,
+    "turnoverUsd": 731000.0,
+    "maxPositionQuantity": 15400.0,
+    "maxPositionValueUsd": 365500.0,
+    "maxMarginUsd": 73100.0
+  },
+  "116": {
+    "feeUsd": -58.6,
+    "turnoverUsd": 195000.0,
+    "maxPositionQuantity": 22400.0,
+    "maxPositionValueUsd": 94500.0,
+    "maxMarginUsd": 18900.0
+  },
+  "117": {
+    "feeUsd": -37.0,
+    "turnoverUsd": 123000.0,
+    "maxPositionQuantity": 12600.0,
+    "maxPositionValueUsd": 63400.0,
+    "maxMarginUsd": 12700.0
+  },
+  "118": {
+    "feeUsd": -118.0,
+    "turnoverUsd": 394000.0,
+    "maxPositionQuantity": 36600.0,
+    "maxPositionValueUsd": 205000.0,
+    "maxMarginUsd": 40900.0
+  },
+  "119": {
+    "feeUsd": -121.0,
+    "turnoverUsd": 402000.0,
+    "maxPositionQuantity": 400000.0,
+    "maxPositionValueUsd": 194000.0,
+    "maxMarginUsd": 38900.0
+  },
+  "120": {
+    "feeUsd": -183.0,
+    "turnoverUsd": 609000.0,
+    "maxPositionQuantity": 16000.0,
+    "maxPositionValueUsd": 291000.0,
+    "maxMarginUsd": 29100.0
+  },
+  "121": {
+    "feeUsd": -315.0,
+    "turnoverUsd": 1160000.0,
+    "maxPositionQuantity": 13.0,
+    "maxPositionValueUsd": 562000.0,
+    "maxMarginUsd": 37500.0
+  },
+  "122": {
+    "feeUsd": -184.0,
+    "turnoverUsd": 612000.0,
+    "maxPositionQuantity": 4608.0,
+    "maxPositionValueUsd": 296000.0,
+    "maxMarginUsd": 59100.0
+  },
+  "123": {
+    "feeUsd": -162.0,
+    "turnoverUsd": 541000.0,
+    "maxPositionQuantity": 124000.0,
+    "maxPositionValueUsd": 255000.0,
+    "maxMarginUsd": 51000.0
+  },
+  "124": {
+    "feeUsd": -176.0,
+    "turnoverUsd": 585000.0,
+    "maxPositionQuantity": 19100.0,
+    "maxPositionValueUsd": 275000.0,
+    "maxMarginUsd": 54900.0
+  },
+  "125": {
+    "feeUsd": -196.0,
+    "turnoverUsd": 785000.0,
+    "maxPositionQuantity": 556000.0,
+    "maxPositionValueUsd": 381500.0,
+    "maxMarginUsd": 76300.0
+  },
+  "126": {
+    "feeUsd": -283.0,
+    "turnoverUsd": 1150000.0,
+    "maxPositionQuantity": 34400.0,
+    "maxPositionValueUsd": 560000.0,
+    "maxMarginUsd": 112000.0
+  },
+  "127": {
+    "feeUsd": -1040.0,
+    "turnoverUsd": 4160000.0,
+    "maxPositionQuantity": 38.6,
+    "maxPositionValueUsd": 2010000.0,
+    "maxMarginUsd": 201000.0
+  },
+  "128": {
+    "feeUsd": -1263.0,
+    "turnoverUsd": 5050000.0,
+    "maxPositionQuantity": 514600000000.0,
+    "maxPositionValueUsd": 1375000.0,
+    "maxMarginUsd": 275000.0
+  },
+  "129": {
+    "feeUsd": -799.0,
+    "turnoverUsd": 3190000.0,
+    "maxPositionQuantity": 217000.0,
+    "maxPositionValueUsd": 1640000.0,
+    "maxMarginUsd": 164000.0
+  },
+  "130": {
+    "feeUsd": -726.0,
+    "turnoverUsd": 2910000.0,
+    "maxPositionQuantity": 19300.0,
+    "maxPositionValueUsd": 1410000.0,
+    "maxMarginUsd": 282000.0
+  },
+  "131": {
+    "feeUsd": -434.0,
+    "turnoverUsd": 1740000.0,
+    "maxPositionQuantity": 69400.0,
+    "maxPositionValueUsd": 839000.0,
+    "maxMarginUsd": 105000.0
+  },
+  "132": {
+    "feeUsd": -494.0,
+    "turnoverUsd": 2470000.0,
+    "maxPositionQuantity": 128000.0,
+    "maxPositionValueUsd": 1110000.0,
+    "maxMarginUsd": 159000.0
+  },
+  "133": {
+    "feeUsd": -307.0,
+    "turnoverUsd": 1770000.0,
+    "maxPositionQuantity": 344000.0,
+    "maxPositionValueUsd": 921000.0,
+    "maxMarginUsd": 184000.0
+  },
+  "134": {
+    "feeUsd": -202.0,
+    "turnoverUsd": 1010000.0,
+    "maxPositionQuantity": 174000.0,
+    "maxPositionValueUsd": 490000.0,
+    "maxMarginUsd": 98100.0
+  },
+  "135": {
+    "feeUsd": -143.0,
+    "turnoverUsd": 573000.0,
+    "maxPositionQuantity": 40000.0,
+    "maxPositionValueUsd": 279000.0,
+    "maxMarginUsd": 55800.0
+  },
+  "136": {
+    "feeUsd": -1171.0,
+    "turnoverUsd": 5790000.0,
+    "maxPositionQuantity": 44.7,
+    "maxPositionValueUsd": 3015000.0,
+    "maxMarginUsd": 201000.0
+  },
+  "137": {
+    "feeUsd": -162.0,
+    "turnoverUsd": 1430000.0,
+    "maxPositionQuantity": 129000.0,
+    "maxPositionValueUsd": 560000.0,
+    "maxMarginUsd": 112000.0
+  },
+  "138": {
+    "feeUsd": -148.0,
+    "turnoverUsd": 750000.0,
+    "maxPositionQuantity": 641000.0,
+    "maxPositionValueUsd": 402000.0,
+    "maxMarginUsd": 134000.0
+  },
+  "139": {
+    "feeUsd": -137.0,
+    "turnoverUsd": 685000.0,
+    "maxPositionQuantity": 350000.0,
+    "maxPositionValueUsd": 331000.0,
+    "maxMarginUsd": 110000.0
+  },
+  "140": {
+    "feeUsd": -396.0,
+    "turnoverUsd": 1590000.0,
+    "maxPositionQuantity": 83700000000.0,
+    "maxPositionValueUsd": 754000.0,
+    "maxMarginUsd": 151000.0
+  },
+  "141": {
+    "feeUsd": -606.0,
+    "turnoverUsd": 4150000.0,
+    "maxPositionQuantity": 634.0,
+    "maxPositionValueUsd": 1990000.0,
+    "maxMarginUsd": 199000.0
+  },
+  "142": {
+    "feeUsd": -1761.0,
+    "turnoverUsd": 8670000.0,
+    "maxPositionQuantity": 35480000.0,
+    "maxPositionValueUsd": 2235000.0,
+    "maxMarginUsd": 447000.0
+  },
+  "143": {
+    "feeUsd": -226.0,
+    "turnoverUsd": 1140000.0,
+    "maxPositionQuantity": 389000.0,
+    "maxPositionValueUsd": 558000.0,
+    "maxMarginUsd": 112000.0
+  },
+  "144": {
+    "feeUsd": -420.0,
+    "turnoverUsd": 1740000.0,
+    "maxPositionQuantity": 83230000.0,
+    "maxPositionValueUsd": 827000.0,
+    "maxMarginUsd": 276000.0
+  },
+  "145": {
+    "feeUsd": -382.0,
+    "turnoverUsd": 1530000.0,
+    "maxPositionQuantity": 109000000.0,
+    "maxPositionValueUsd": 732000.0,
+    "maxMarginUsd": 146000.0
+  },
+  "146": {
+    "feeUsd": -1262.0,
+    "turnoverUsd": 6240000.0,
+    "maxPositionQuantity": 4579.0,
+    "maxPositionValueUsd": 3010000.0,
+    "maxMarginUsd": 301000.0
+  },
+  "147": {
+    "feeUsd": -493.0,
+    "turnoverUsd": 2020000.0,
+    "maxPositionQuantity": 564340.0,
+    "maxPositionValueUsd": 950000.0,
+    "maxMarginUsd": 190000.0
+  },
+  "148": {
+    "feeUsd": -632.0,
+    "turnoverUsd": 2720000.0,
+    "maxPositionQuantity": 11420000.0,
+    "maxPositionValueUsd": 1460000.0,
+    "maxMarginUsd": 292000.0
+  },
+  "149": {
+    "feeUsd": -635.0,
+    "turnoverUsd": 2540000.0,
+    "maxPositionQuantity": 11310000.0,
+    "maxPositionValueUsd": 1320000.0,
+    "maxMarginUsd": 264000.0
+  },
+  "150": {
+    "feeUsd": -615.0,
+    "turnoverUsd": 2920000.0,
+    "maxPositionQuantity": 4580000.0,
+    "maxPositionValueUsd": 1550000.0,
+    "maxMarginUsd": 310000.0
+  }
+}

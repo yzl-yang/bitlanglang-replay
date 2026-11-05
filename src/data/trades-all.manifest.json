@@ -1,0 +1,1528 @@
+{
+  "schemaVersion": "trades-all-v1",
+  "tradeCount": 4808,
+  "curated5PctCount": 150,
+  "canonicalKeyRule": "full:<sourceRowId>",
+  "orderingRule": "parseable entryTime ascending, then sourceRowId; invalid entryTime last",
+  "duplicatePolicy": "preserve every source row",
+  "relationshipScope": "all 4,808 trades in chronological order",
+  "marketDataScope": "only mapped curated records inherit prior validation; all other records are not_assessed",
+  "qualityFlagCounts": {
+    "duplicate_composite_preserved": 20,
+    "duration_over_24h": 51,
+    "invalid_exit_time": 1,
+    "missing:exitTime": 1,
+    "negative_duration": 7,
+    "zero_duration": 491
+  },
+  "dataScopeCounts": {
+    "curated_history_validated": 150,
+    "not_assessed": 4658
+  },
+  "marketStatusCounts": {
+    "available": 144,
+    "unavailable": 4664
+  },
+  "relationshipChainCount": 131,
+  "sourceWorkbookSha256": "A8525453BB907A30FFC792349CB147CFF98720F6FD4342D4B49937D0D0D58958",
+  "sourceSheet": "时间排列+去除金额错误单子",
+  "curatedSheet": "5%波动以上单子",
+  "curatedMappingPath": "validation/normalized/curated5pct-full-map.json",
+  "curatedMappingSha256": "585FD147173BD3FE69E82AB7C28321F60689474B1F0F1797C37A6AC6DB894E2B",
+  "bundlePath": "src/data/trades-all.json",
+  "bundleSha256": "C386141D64765323DB8CC361326A9577D6A32688DCE42C52924A629C94AEFCE8",
+  "invalidTimeSourceRowIds": [
+    3513
+  ],
+  "relationshipChains": [
+    {
+      "chainNumber": 1,
+      "sourceRowIds": [
+        12,
+        13
+      ],
+      "canonicalKeys": [
+        "full:12",
+        "full:13"
+      ]
+    },
+    {
+      "chainNumber": 2,
+      "sourceRowIds": [
+        80,
+        81
+      ],
+      "canonicalKeys": [
+        "full:80",
+        "full:81"
+      ]
+    },
+    {
+      "chainNumber": 3,
+      "sourceRowIds": [
+        82,
+        83
+      ],
+      "canonicalKeys": [
+        "full:82",
+        "full:83"
+      ]
+    },
+    {
+      "chainNumber": 4,
+      "sourceRowIds": [
+        99,
+        100
+      ],
+      "canonicalKeys": [
+        "full:99",
+        "full:100"
+      ]
+    },
+    {
+      "chainNumber": 5,
+      "sourceRowIds": [
+        128,
+        129
+      ],
+      "canonicalKeys": [
+        "full:128",
+        "full:129"
+      ]
+    },
+    {
+      "chainNumber": 6,
+      "sourceRowIds": [
+        177,
+        178
+      ],
+      "canonicalKeys": [
+        "full:177",
+        "full:178"
+      ]
+    },
+    {
+      "chainNumber": 7,
+      "sourceRowIds": [
+        197,
+        198
+      ],
+      "canonicalKeys": [
+        "full:197",
+        "full:198"
+      ]
+    },
+    {
+      "chainNumber": 8,
+      "sourceRowIds": [
+        203,
+        204
+      ],
+      "canonicalKeys": [
+        "full:203",
+        "full:204"
+      ]
+    },
+    {
+      "chainNumber": 9,
+      "sourceRowIds": [
+        206,
+        207
+      ],
+      "canonicalKeys": [
+        "full:206",
+        "full:207"
+      ]
+    },
+    {
+      "chainNumber": 10,
+      "sourceRowIds": [
+        219,
+        220
+      ],
+      "canonicalKeys": [
+        "full:219",
+        "full:220"
+      ]
+    },
+    {
+      "chainNumber": 11,
+      "sourceRowIds": [
+        265,
+        266
+      ],
+      "canonicalKeys": [
+        "full:265",
+        "full:266"
+      ]
+    },
+    {
+      "chainNumber": 12,
+      "sourceRowIds": [
+        329,
+        330
+      ],
+      "canonicalKeys": [
+        "full:329",
+        "full:330"
+      ]
+    },
+    {
+      "chainNumber": 13,
+      "sourceRowIds": [
+        385,
+        386
+      ],
+      "canonicalKeys": [
+        "full:385",
+        "full:386"
+      ]
+    },
+    {
+      "chainNumber": 14,
+      "sourceRowIds": [
+        394,
+        395
+      ],
+      "canonicalKeys": [
+        "full:394",
+        "full:395"
+      ]
+    },
+    {
+      "chainNumber": 15,
+      "sourceRowIds": [
+        451,
+        452
+      ],
+      "canonicalKeys": [
+        "full:451",
+        "full:452"
+      ]
+    },
+    {
+      "chainNumber": 16,
+      "sourceRowIds": [
+        526,
+        527
+      ],
+      "canonicalKeys": [
+        "full:526",
+        "full:527"
+      ]
+    },
+    {
+      "chainNumber": 17,
+      "sourceRowIds": [
+        577,
+        578
+      ],
+      "canonicalKeys": [
+        "full:577",
+        "full:578"
+      ]
+    },
+    {
+      "chainNumber": 18,
+      "sourceRowIds": [
+        584,
+        585
+      ],
+      "canonicalKeys": [
+        "full:584",
+        "full:585"
+      ]
+    },
+    {
+      "chainNumber": 19,
+      "sourceRowIds": [
+        586,
+        587
+      ],
+      "canonicalKeys": [
+        "full:586",
+        "full:587"
+      ]
+    },
+    {
+      "chainNumber": 20,
+      "sourceRowIds": [
+        634,
+        635
+      ],
+      "canonicalKeys": [
+        "full:634",
+        "full:635"
+      ]
+    },
+    {
+      "chainNumber": 21,
+      "sourceRowIds": [
+        645,
+        646
+      ],
+      "canonicalKeys": [
+        "full:645",
+        "full:646"
+      ]
+    },
+    {
+      "chainNumber": 22,
+      "sourceRowIds": [
+        772,
+        773
+      ],
+      "canonicalKeys": [
+        "full:772",
+        "full:773"
+      ]
+    },
+    {
+      "chainNumber": 23,
+      "sourceRowIds": [
+        785,
+        786
+      ],
+      "canonicalKeys": [
+        "full:785",
+        "full:786"
+      ]
+    },
+    {
+      "chainNumber": 24,
+      "sourceRowIds": [
+        823,
+        824
+      ],
+      "canonicalKeys": [
+        "full:823",
+        "full:824"
+      ]
+    },
+    {
+      "chainNumber": 25,
+      "sourceRowIds": [
+        869,
+        870
+      ],
+      "canonicalKeys": [
+        "full:869",
+        "full:870"
+      ]
+    },
+    {
+      "chainNumber": 26,
+      "sourceRowIds": [
+        877,
+        878
+      ],
+      "canonicalKeys": [
+        "full:877",
+        "full:878"
+      ]
+    },
+    {
+      "chainNumber": 27,
+      "sourceRowIds": [
+        880,
+        881
+      ],
+      "canonicalKeys": [
+        "full:880",
+        "full:881"
+      ]
+    },
+    {
+      "chainNumber": 28,
+      "sourceRowIds": [
+        896,
+        897
+      ],
+      "canonicalKeys": [
+        "full:896",
+        "full:897"
+      ]
+    },
+    {
+      "chainNumber": 29,
+      "sourceRowIds": [
+        913,
+        914
+      ],
+      "canonicalKeys": [
+        "full:913",
+        "full:914"
+      ]
+    },
+    {
+      "chainNumber": 30,
+      "sourceRowIds": [
+        919,
+        920
+      ],
+      "canonicalKeys": [
+        "full:919",
+        "full:920"
+      ]
+    },
+    {
+      "chainNumber": 31,
+      "sourceRowIds": [
+        959,
+        960
+      ],
+      "canonicalKeys": [
+        "full:959",
+        "full:960"
+      ]
+    },
+    {
+      "chainNumber": 32,
+      "sourceRowIds": [
+        977,
+        978
+      ],
+      "canonicalKeys": [
+        "full:977",
+        "full:978"
+      ]
+    },
+    {
+      "chainNumber": 33,
+      "sourceRowIds": [
+        988,
+        989
+      ],
+      "canonicalKeys": [
+        "full:988",
+        "full:989"
+      ]
+    },
+    {
+      "chainNumber": 34,
+      "sourceRowIds": [
+        1012,
+        1013
+      ],
+      "canonicalKeys": [
+        "full:1012",
+        "full:1013"
+      ]
+    },
+    {
+      "chainNumber": 35,
+      "sourceRowIds": [
+        1038,
+        1039,
+        1040
+      ],
+      "canonicalKeys": [
+        "full:1038",
+        "full:1039",
+        "full:1040"
+      ]
+    },
+    {
+      "chainNumber": 36,
+      "sourceRowIds": [
+        1092,
+        1093
+      ],
+      "canonicalKeys": [
+        "full:1092",
+        "full:1093"
+      ]
+    },
+    {
+      "chainNumber": 37,
+      "sourceRowIds": [
+        1095,
+        1096,
+        1097
+      ],
+      "canonicalKeys": [
+        "full:1095",
+        "full:1096",
+        "full:1097"
+      ]
+    },
+    {
+      "chainNumber": 38,
+      "sourceRowIds": [
+        1098,
+        1099
+      ],
+      "canonicalKeys": [
+        "full:1098",
+        "full:1099"
+      ]
+    },
+    {
+      "chainNumber": 39,
+      "sourceRowIds": [
+        1100,
+        1101,
+        1102
+      ],
+      "canonicalKeys": [
+        "full:1100",
+        "full:1101",
+        "full:1102"
+      ]
+    },
+    {
+      "chainNumber": 40,
+      "sourceRowIds": [
+        1104,
+        1105,
+        1106
+      ],
+      "canonicalKeys": [
+        "full:1104",
+        "full:1105",
+        "full:1106"
+      ]
+    },
+    {
+      "chainNumber": 41,
+      "sourceRowIds": [
+        1107,
+        1108
+      ],
+      "canonicalKeys": [
+        "full:1107",
+        "full:1108"
+      ]
+    },
+    {
+      "chainNumber": 42,
+      "sourceRowIds": [
+        1109,
+        1110
+      ],
+      "canonicalKeys": [
+        "full:1109",
+        "full:1110"
+      ]
+    },
+    {
+      "chainNumber": 43,
+      "sourceRowIds": [
+        1189,
+        1190
+      ],
+      "canonicalKeys": [
+        "full:1189",
+        "full:1190"
+      ]
+    },
+    {
+      "chainNumber": 44,
+      "sourceRowIds": [
+        1191,
+        1192,
+        1193
+      ],
+      "canonicalKeys": [
+        "full:1191",
+        "full:1192",
+        "full:1193"
+      ]
+    },
+    {
+      "chainNumber": 45,
+      "sourceRowIds": [
+        1195,
+        1196
+      ],
+      "canonicalKeys": [
+        "full:1195",
+        "full:1196"
+      ]
+    },
+    {
+      "chainNumber": 46,
+      "sourceRowIds": [
+        1202,
+        1203,
+        1204,
+        1205,
+        1206
+      ],
+      "canonicalKeys": [
+        "full:1202",
+        "full:1203",
+        "full:1204",
+        "full:1205",
+        "full:1206"
+      ]
+    },
+    {
+      "chainNumber": 47,
+      "sourceRowIds": [
+        1207,
+        1208
+      ],
+      "canonicalKeys": [
+        "full:1207",
+        "full:1208"
+      ]
+    },
+    {
+      "chainNumber": 48,
+      "sourceRowIds": [
+        1210,
+        1211
+      ],
+      "canonicalKeys": [
+        "full:1210",
+        "full:1211"
+      ]
+    },
+    {
+      "chainNumber": 49,
+      "sourceRowIds": [
+        1212,
+        1213,
+        1214,
+        1215,
+        1216
+      ],
+      "canonicalKeys": [
+        "full:1212",
+        "full:1213",
+        "full:1214",
+        "full:1215",
+        "full:1216"
+      ]
+    },
+    {
+      "chainNumber": 50,
+      "sourceRowIds": [
+        1218,
+        1219
+      ],
+      "canonicalKeys": [
+        "full:1218",
+        "full:1219"
+      ]
+    },
+    {
+      "chainNumber": 51,
+      "sourceRowIds": [
+        1221,
+        1222
+      ],
+      "canonicalKeys": [
+        "full:1221",
+        "full:1222"
+      ]
+    },
+    {
+      "chainNumber": 52,
+      "sourceRowIds": [
+        1227,
+        1228
+      ],
+      "canonicalKeys": [
+        "full:1227",
+        "full:1228"
+      ]
+    },
+    {
+      "chainNumber": 53,
+      "sourceRowIds": [
+        1230,
+        1231,
+        1232
+      ],
+      "canonicalKeys": [
+        "full:1230",
+        "full:1231",
+        "full:1232"
+      ]
+    },
+    {
+      "chainNumber": 54,
+      "sourceRowIds": [
+        1234,
+        1235
+      ],
+      "canonicalKeys": [
+        "full:1234",
+        "full:1235"
+      ]
+    },
+    {
+      "chainNumber": 55,
+      "sourceRowIds": [
+        1236,
+        1237,
+        1238
+      ],
+      "canonicalKeys": [
+        "full:1236",
+        "full:1237",
+        "full:1238"
+      ]
+    },
+    {
+      "chainNumber": 56,
+      "sourceRowIds": [
+        1240,
+        1241,
+        1242
+      ],
+      "canonicalKeys": [
+        "full:1240",
+        "full:1241",
+        "full:1242"
+      ]
+    },
+    {
+      "chainNumber": 57,
+      "sourceRowIds": [
+        1245,
+        1246,
+        1247,
+        1248
+      ],
+      "canonicalKeys": [
+        "full:1245",
+        "full:1246",
+        "full:1247",
+        "full:1248"
+      ]
+    },
+    {
+      "chainNumber": 58,
+      "sourceRowIds": [
+        1250,
+        1251
+      ],
+      "canonicalKeys": [
+        "full:1250",
+        "full:1251"
+      ]
+    },
+    {
+      "chainNumber": 59,
+      "sourceRowIds": [
+        1252,
+        1253,
+        1254
+      ],
+      "canonicalKeys": [
+        "full:1252",
+        "full:1253",
+        "full:1254"
+      ]
+    },
+    {
+      "chainNumber": 60,
+      "sourceRowIds": [
+        1255,
+        1256
+      ],
+      "canonicalKeys": [
+        "full:1255",
+        "full:1256"
+      ]
+    },
+    {
+      "chainNumber": 61,
+      "sourceRowIds": [
+        1261,
+        1262
+      ],
+      "canonicalKeys": [
+        "full:1261",
+        "full:1262"
+      ]
+    },
+    {
+      "chainNumber": 62,
+      "sourceRowIds": [
+        1265,
+        1266,
+        1267,
+        1268
+      ],
+      "canonicalKeys": [
+        "full:1265",
+        "full:1266",
+        "full:1267",
+        "full:1268"
+      ]
+    },
+    {
+      "chainNumber": 63,
+      "sourceRowIds": [
+        1269,
+        1270
+      ],
+      "canonicalKeys": [
+        "full:1269",
+        "full:1270"
+      ]
+    },
+    {
+      "chainNumber": 64,
+      "sourceRowIds": [
+        1273,
+        1274,
+        1275,
+        1276
+      ],
+      "canonicalKeys": [
+        "full:1273",
+        "full:1274",
+        "full:1275",
+        "full:1276"
+      ]
+    },
+    {
+      "chainNumber": 65,
+      "sourceRowIds": [
+        1277,
+        1278
+      ],
+      "canonicalKeys": [
+        "full:1277",
+        "full:1278"
+      ]
+    },
+    {
+      "chainNumber": 66,
+      "sourceRowIds": [
+        1280,
+        1281
+      ],
+      "canonicalKeys": [
+        "full:1280",
+        "full:1281"
+      ]
+    },
+    {
+      "chainNumber": 67,
+      "sourceRowIds": [
+        1284,
+        1285
+      ],
+      "canonicalKeys": [
+        "full:1284",
+        "full:1285"
+      ]
+    },
+    {
+      "chainNumber": 68,
+      "sourceRowIds": [
+        1294,
+        1295
+      ],
+      "canonicalKeys": [
+        "full:1294",
+        "full:1295"
+      ]
+    },
+    {
+      "chainNumber": 69,
+      "sourceRowIds": [
+        1296,
+        1297
+      ],
+      "canonicalKeys": [
+        "full:1296",
+        "full:1297"
+      ]
+    },
+    {
+      "chainNumber": 70,
+      "sourceRowIds": [
+        1309,
+        1310
+      ],
+      "canonicalKeys": [
+        "full:1309",
+        "full:1310"
+      ]
+    },
+    {
+      "chainNumber": 71,
+      "sourceRowIds": [
+        1313,
+        1314
+      ],
+      "canonicalKeys": [
+        "full:1313",
+        "full:1314"
+      ]
+    },
+    {
+      "chainNumber": 72,
+      "sourceRowIds": [
+        1348,
+        1349
+      ],
+      "canonicalKeys": [
+        "full:1348",
+        "full:1349"
+      ]
+    },
+    {
+      "chainNumber": 73,
+      "sourceRowIds": [
+        1456,
+        1457
+      ],
+      "canonicalKeys": [
+        "full:1456",
+        "full:1457"
+      ]
+    },
+    {
+      "chainNumber": 74,
+      "sourceRowIds": [
+        1652,
+        1653
+      ],
+      "canonicalKeys": [
+        "full:1652",
+        "full:1653"
+      ]
+    },
+    {
+      "chainNumber": 75,
+      "sourceRowIds": [
+        1750,
+        1751
+      ],
+      "canonicalKeys": [
+        "full:1750",
+        "full:1751"
+      ]
+    },
+    {
+      "chainNumber": 76,
+      "sourceRowIds": [
+        1805,
+        1806
+      ],
+      "canonicalKeys": [
+        "full:1805",
+        "full:1806"
+      ]
+    },
+    {
+      "chainNumber": 77,
+      "sourceRowIds": [
+        1816,
+        1817
+      ],
+      "canonicalKeys": [
+        "full:1816",
+        "full:1817"
+      ]
+    },
+    {
+      "chainNumber": 78,
+      "sourceRowIds": [
+        1825,
+        1826
+      ],
+      "canonicalKeys": [
+        "full:1825",
+        "full:1826"
+      ]
+    },
+    {
+      "chainNumber": 79,
+      "sourceRowIds": [
+        1850,
+        1851
+      ],
+      "canonicalKeys": [
+        "full:1850",
+        "full:1851"
+      ]
+    },
+    {
+      "chainNumber": 80,
+      "sourceRowIds": [
+        1903,
+        1904
+      ],
+      "canonicalKeys": [
+        "full:1903",
+        "full:1904"
+      ]
+    },
+    {
+      "chainNumber": 81,
+      "sourceRowIds": [
+        1923,
+        1924
+      ],
+      "canonicalKeys": [
+        "full:1923",
+        "full:1924"
+      ]
+    },
+    {
+      "chainNumber": 82,
+      "sourceRowIds": [
+        1981,
+        1982
+      ],
+      "canonicalKeys": [
+        "full:1981",
+        "full:1982"
+      ]
+    },
+    {
+      "chainNumber": 83,
+      "sourceRowIds": [
+        1983,
+        1984
+      ],
+      "canonicalKeys": [
+        "full:1983",
+        "full:1984"
+      ]
+    },
+    {
+      "chainNumber": 84,
+      "sourceRowIds": [
+        2025,
+        2026,
+        2027
+      ],
+      "canonicalKeys": [
+        "full:2025",
+        "full:2026",
+        "full:2027"
+      ]
+    },
+    {
+      "chainNumber": 85,
+      "sourceRowIds": [
+        2029,
+        2030
+      ],
+      "canonicalKeys": [
+        "full:2029",
+        "full:2030"
+      ]
+    },
+    {
+      "chainNumber": 86,
+      "sourceRowIds": [
+        2032,
+        2033
+      ],
+      "canonicalKeys": [
+        "full:2032",
+        "full:2033"
+      ]
+    },
+    {
+      "chainNumber": 87,
+      "sourceRowIds": [
+        2061,
+        2062
+      ],
+      "canonicalKeys": [
+        "full:2061",
+        "full:2062"
+      ]
+    },
+    {
+      "chainNumber": 88,
+      "sourceRowIds": [
+        2090,
+        2091
+      ],
+      "canonicalKeys": [
+        "full:2090",
+        "full:2091"
+      ]
+    },
+    {
+      "chainNumber": 89,
+      "sourceRowIds": [
+        2221,
+        2222
+      ],
+      "canonicalKeys": [
+        "full:2221",
+        "full:2222"
+      ]
+    },
+    {
+      "chainNumber": 90,
+      "sourceRowIds": [
+        2272,
+        2273
+      ],
+      "canonicalKeys": [
+        "full:2272",
+        "full:2273"
+      ]
+    },
+    {
+      "chainNumber": 91,
+      "sourceRowIds": [
+        2380,
+        2381
+      ],
+      "canonicalKeys": [
+        "full:2380",
+        "full:2381"
+      ]
+    },
+    {
+      "chainNumber": 92,
+      "sourceRowIds": [
+        2382,
+        2383
+      ],
+      "canonicalKeys": [
+        "full:2382",
+        "full:2383"
+      ]
+    },
+    {
+      "chainNumber": 93,
+      "sourceRowIds": [
+        2483,
+        2484
+      ],
+      "canonicalKeys": [
+        "full:2483",
+        "full:2484"
+      ]
+    },
+    {
+      "chainNumber": 94,
+      "sourceRowIds": [
+        2548,
+        2549
+      ],
+      "canonicalKeys": [
+        "full:2548",
+        "full:2549"
+      ]
+    },
+    {
+      "chainNumber": 95,
+      "sourceRowIds": [
+        2566,
+        2567
+      ],
+      "canonicalKeys": [
+        "full:2566",
+        "full:2567"
+      ]
+    },
+    {
+      "chainNumber": 96,
+      "sourceRowIds": [
+        2688,
+        2689
+      ],
+      "canonicalKeys": [
+        "full:2688",
+        "full:2689"
+      ]
+    },
+    {
+      "chainNumber": 97,
+      "sourceRowIds": [
+        2714,
+        2715
+      ],
+      "canonicalKeys": [
+        "full:2714",
+        "full:2715"
+      ]
+    },
+    {
+      "chainNumber": 98,
+      "sourceRowIds": [
+        2753,
+        2754
+      ],
+      "canonicalKeys": [
+        "full:2753",
+        "full:2754"
+      ]
+    },
+    {
+      "chainNumber": 99,
+      "sourceRowIds": [
+        2792,
+        2793,
+        2794
+      ],
+      "canonicalKeys": [
+        "full:2792",
+        "full:2793",
+        "full:2794"
+      ]
+    },
+    {
+      "chainNumber": 100,
+      "sourceRowIds": [
+        2813,
+        2814
+      ],
+      "canonicalKeys": [
+        "full:2813",
+        "full:2814"
+      ]
+    },
+    {
+      "chainNumber": 101,
+      "sourceRowIds": [
+        2938,
+        2939
+      ],
+      "canonicalKeys": [
+        "full:2938",
+        "full:2939"
+      ]
+    },
+    {
+      "chainNumber": 102,
+      "sourceRowIds": [
+        3065,
+        3066
+      ],
+      "canonicalKeys": [
+        "full:3065",
+        "full:3066"
+      ]
+    },
+    {
+      "chainNumber": 103,
+      "sourceRowIds": [
+        3091,
+        3092
+      ],
+      "canonicalKeys": [
+        "full:3091",
+        "full:3092"
+      ]
+    },
+    {
+      "chainNumber": 104,
+      "sourceRowIds": [
+        3254,
+        3255
+      ],
+      "canonicalKeys": [
+        "full:3254",
+        "full:3255"
+      ]
+    },
+    {
+      "chainNumber": 105,
+      "sourceRowIds": [
+        3256,
+        3257
+      ],
+      "canonicalKeys": [
+        "full:3256",
+        "full:3257"
+      ]
+    },
+    {
+      "chainNumber": 106,
+      "sourceRowIds": [
+        3258,
+        3259
+      ],
+      "canonicalKeys": [
+        "full:3258",
+        "full:3259"
+      ]
+    },
+    {
+      "chainNumber": 107,
+      "sourceRowIds": [
+        3274,
+        3275
+      ],
+      "canonicalKeys": [
+        "full:3274",
+        "full:3275"
+      ]
+    },
+    {
+      "chainNumber": 108,
+      "sourceRowIds": [
+        3277,
+        3278
+      ],
+      "canonicalKeys": [
+        "full:3277",
+        "full:3278"
+      ]
+    },
+    {
+      "chainNumber": 109,
+      "sourceRowIds": [
+        3288,
+        3289
+      ],
+      "canonicalKeys": [
+        "full:3288",
+        "full:3289"
+      ]
+    },
+    {
+      "chainNumber": 110,
+      "sourceRowIds": [
+        3290,
+        3291
+      ],
+      "canonicalKeys": [
+        "full:3290",
+        "full:3291"
+      ]
+    },
+    {
+      "chainNumber": 111,
+      "sourceRowIds": [
+        3292,
+        3293
+      ],
+      "canonicalKeys": [
+        "full:3292",
+        "full:3293"
+      ]
+    },
+    {
+      "chainNumber": 112,
+      "sourceRowIds": [
+        3434,
+        3435
+      ],
+      "canonicalKeys": [
+        "full:3434",
+        "full:3435"
+      ]
+    },
+    {
+      "chainNumber": 113,
+      "sourceRowIds": [
+        3488,
+        3489
+      ],
+      "canonicalKeys": [
+        "full:3488",
+        "full:3489"
+      ]
+    },
+    {
+      "chainNumber": 114,
+      "sourceRowIds": [
+        3499,
+        3500
+      ],
+      "canonicalKeys": [
+        "full:3499",
+        "full:3500"
+      ]
+    },
+    {
+      "chainNumber": 115,
+      "sourceRowIds": [
+        3539,
+        3540
+      ],
+      "canonicalKeys": [
+        "full:3539",
+        "full:3540"
+      ]
+    },
+    {
+      "chainNumber": 116,
+      "sourceRowIds": [
+        3639,
+        3640
+      ],
+      "canonicalKeys": [
+        "full:3639",
+        "full:3640"
+      ]
+    },
+    {
+      "chainNumber": 117,
+      "sourceRowIds": [
+        3724,
+        3725
+      ],
+      "canonicalKeys": [
+        "full:3724",
+        "full:3725"
+      ]
+    },
+    {
+      "chainNumber": 118,
+      "sourceRowIds": [
+        3736,
+        3737
+      ],
+      "canonicalKeys": [
+        "full:3736",
+        "full:3737"
+      ]
+    },
+    {
+      "chainNumber": 119,
+      "sourceRowIds": [
+        3738,
+        3739
+      ],
+      "canonicalKeys": [
+        "full:3738",
+        "full:3739"
+      ]
+    },
+    {
+      "chainNumber": 120,
+      "sourceRowIds": [
+        3779,
+        3780
+      ],
+      "canonicalKeys": [
+        "full:3779",
+        "full:3780"
+      ]
+    },
+    {
+      "chainNumber": 121,
+      "sourceRowIds": [
+        3852,
+        3853
+      ],
+      "canonicalKeys": [
+        "full:3852",
+        "full:3853"
+      ]
+    },
+    {
+      "chainNumber": 122,
+      "sourceRowIds": [
+        3928,
+        3929,
+        3930
+      ],
+      "canonicalKeys": [
+        "full:3928",
+        "full:3929",
+        "full:3930"
+      ]
+    },
+    {
+      "chainNumber": 123,
+      "sourceRowIds": [
+        3957,
+        3958
+      ],
+      "canonicalKeys": [
+        "full:3957",
+        "full:3958"
+      ]
+    },
+    {
+      "chainNumber": 124,
+      "sourceRowIds": [
+        4335,
+        4336
+      ],
+      "canonicalKeys": [
+        "full:4335",
+        "full:4336"
+      ]
+    },
+    {
+      "chainNumber": 125,
+      "sourceRowIds": [
+        4458,
+        4459
+      ],
+      "canonicalKeys": [
+        "full:4458",
+        "full:4459"
+      ]
+    },
+    {
+      "chainNumber": 126,
+      "sourceRowIds": [
+        4571,
+        4572
+      ],
+      "canonicalKeys": [
+        "full:4571",
+        "full:4572"
+      ]
+    },
+    {
+      "chainNumber": 127,
+      "sourceRowIds": [
+        4576,
+        4577
+      ],
+      "canonicalKeys": [
+        "full:4576",
+        "full:4577"
+      ]
+    },
+    {
+      "chainNumber": 128,
+      "sourceRowIds": [
+        4588,
+        4589
+      ],
+      "canonicalKeys": [
+        "full:4588",
+        "full:4589"
+      ]
+    },
+    {
+      "chainNumber": 129,
+      "sourceRowIds": [
+        4593,
+        4594
+      ],
+      "canonicalKeys": [
+        "full:4593",
+        "full:4594"
+      ]
+    },
+    {
+      "chainNumber": 130,
+      "sourceRowIds": [
+        4629,
+        4630
+      ],
+      "canonicalKeys": [
+        "full:4629",
+        "full:4630"
+      ]
+    },
+    {
+      "chainNumber": 131,
+      "sourceRowIds": [
+        4745,
+        4746
+      ],
+      "canonicalKeys": [
+        "full:4745",
+        "full:4746"
+      ]
+    }
+  ]
+}

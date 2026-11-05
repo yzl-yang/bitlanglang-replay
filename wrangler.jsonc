@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "replay123",
+  "compatibility_date": "2026-08-19",
+  "pages_build_output_dir": "./dist-pages",
+  "r2_buckets": [
+    {
+      "binding": "HISTORY_BUCKET",
+      "bucket_name": "bitlanglang-history-prod"
+    }
+  ]
+}
