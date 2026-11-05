@@ -29,12 +29,14 @@ pnpm exec vite --config vite.restore.config.ts
 构建检查及本地预览：
 
 ```powershell
-pnpm exec tsc -b
+pnpm exec tsc --noEmit --lib 'ES2022,DOM,DOM.Iterable'
 pnpm exec vite build --config vite.restore.config.ts
 pnpm exec vite preview --config vite.restore.config.ts
 ```
 
 `pnpm test` 可以运行现有测试；部分历史数据验收依赖未备份的完整 K 线、执行回执或外部原始文件，因此源码备份不保证所有历史数据测试可离线通过。原 README 中的 `pnpm dev` / `pnpm run build` 使用 `public-runtime`，新克隆缺少行情缓存时请先用上面的恢复配置。
+
+当前源码中的一个测试使用了 `Array.at()`，而原 `tsconfig.json` 的库版本是 ES2020，因此直接执行 `pnpm exec tsc -b` 会在 `src/usePaperTrading.test.tsx:21` 报错。上面的类型检查命令临时指定 ES2022；保留了原项目文件，不在备份任务中修改业务代码。
 
 ## 历史行情与云端账号
 
